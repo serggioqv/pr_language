@@ -1,0 +1,19 @@
+Checker has failed. Below is the log of the checker
+=============================================
+g++ -Wall -std=c++11   -c -o node.o node.cpp
+g++ -Wall -std=c++11   -c -o list.o list.cpp
+g++ -Wall -std=c++11   -c -o stackrecursion.o stackrecursion.cpp
+<builtin>: recipe for target 'stackrecursion.o' failed
+File simple-input.txt found
+File simple-output.txt found
+======================================
+All files are present in folder. Good!
+======================================
+Deleting stackrecursion
+Deleting object files
+make: ran successfully
+Error: Executable stackrecursion is not created by running command make
+FAIL
+==================================================
+Final score:
+0
